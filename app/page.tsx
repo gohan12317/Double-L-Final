@@ -24,12 +24,12 @@ export default async function Home() {
         <p className="intro-reveal text-gray-300 w-3/4">Full-service construction and real estate company across Cebu since 2010. Design, build, buy, sell, and manage — all under one trusted name.</p>
 
         <div className="intro-reveal flex gap-4 mt-8">
-          <button className="bg-accent text-white font-bold py-2 px-4 rounded hover:bg-accent-hover">
+          <Link href="/projects" className="bg-[var(--accent)] text-white font-bold py-2 px-4 rounded hover:bg-[#8f1d1d]">
             View Our Projects
-          </button>
-          <button className="border border-white text-white font-bold py-2 px-4 rounded hover:bg-white hover:text-black">
+          </Link>
+          <Link href="/contact" className="border border-white text-white font-bold py-2 px-4 rounded hover:bg-white hover:text-black">
             Contact Us
-          </button>
+          </Link>
         </div>
 
         </div>
