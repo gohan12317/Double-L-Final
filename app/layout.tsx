@@ -5,6 +5,7 @@ import "./globals.css";
 import Navbar from "./components/navbar";
 import Footer from "./components/footer";
 import IntroAnimation from "./components/IntroAnimation";
+import PageTransition from "./components/PageTransition";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -32,8 +33,10 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col">
         <IntroAnimation />
         <Navbar />
-        {children}
-        <Footer />
+        <PageTransition>
+          {children}
+          <Footer />
+        </PageTransition>
       </body>
     </html>
   );
