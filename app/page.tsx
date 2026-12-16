@@ -11,19 +11,19 @@ export default async function Home() {
       <section className="relative min-h-[600px] md:max-h-screen[300px] lg:min-h-screen grid grid-cols-1 md:grid-cols-2">
         
           <div className="relative z-10 flex flex-col items-center text-center min-h-full md:items-start md:text-left md:px-[10%] py-[15%]">          
-            <div className="flex items-center gap-4 mb-8">
+            <div className="intro-reveal flex items-center gap-4 mb-8">
             <div className="hidden md:block w-10 h-px bg-white" />
             <p className="text-[10px] md:text-[11px] font-bold uppercase tracking-[0.25em] text-white/70">Double L Builders Inc. · Cebu, Philippines</p>
           </div>
           <br></br>
 
-          <h1 className="font-display font-black text-white leading-[0.92] mb-8" style={{ fontSize: 'clamp(3rem, 5vw, 7rem)' }}>
+          <h1 className="intro-reveal font-display font-black text-white leading-[0.92] mb-8" style={{ fontSize: 'clamp(3rem, 5vw, 7rem)' }}>
             Building<br />Quality.<br /><span className="text-white/60">Creating Value.</span>
           </h1>
 
-        <p className="text-gray-300 w-3/4">Full-service construction and real estate company across Cebu since 2010. Design, build, buy, sell, and manage — all under one trusted name.</p>
+        <p className="intro-reveal text-gray-300 w-3/4">Full-service construction and real estate company across Cebu since 2010. Design, build, buy, sell, and manage — all under one trusted name.</p>
 
-        <div className="flex gap-4 mt-8">
+        <div className="intro-reveal flex gap-4 mt-8">
           <button className="bg-accent text-white font-bold py-2 px-4 rounded hover:bg-accent-hover">
             View Our Projects
           </button>
@@ -34,7 +34,7 @@ export default async function Home() {
 
         </div>
         
-        <div className="absolute inset-0 md:relative min-h-[400px]">
+        <div className="intro-hero-media absolute inset-0 md:relative min-h-[400px] overflow-hidden">
             <Image
               src="/Images/Main/hero.jpg"
               alt="Double L Builders project"

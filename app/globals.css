@@ -23,3 +23,21 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+html:not(.intro-seen) {
+  overflow: hidden;
+}
+
+html.intro-seen [data-intro-overlay] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    overflow: auto;
+  }
+
+  [data-intro-overlay] {
+    display: none;
+  }
+}
