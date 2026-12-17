@@ -96,14 +96,14 @@ export default function ContactPage() {
     <main ref={root} className="min-h-screen bg-white text-gray-900">
       <section className="relative flex min-h-[420px] items-end overflow-hidden text-white md:min-h-[520px]">
         <Image
-          src="/Images/Main/hero.jpg"
-          alt="Double L Builders project"
+          src="/Images/Main/contact-hero.jpg"
+          alt="A bright modern living room with timber, stone, and glass"
           fill
           priority
-          className="object-cover"
+          className="object-cover object-[center_60%]"
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/45 to-black/30" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/30 to-black/15" />
         <div className="relative z-10 mx-auto w-full max-w-[1100px] px-6 pb-14 pt-28 md:pb-20">
           <div
             data-contact="line"
