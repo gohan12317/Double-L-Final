@@ -5,9 +5,9 @@ import Link from 'next/link'
 export default function Services() {
     return (
       <main>
-        <section className="relative min-h-[200px] md:max-h-screen[300px] bg-[var(--dirty-gray)]">
+        <section className="relative min-h-[200px] md:max-h-screen[300px] xl:min-h-[250px] bg-[var(--dirty-gray)]">
 
-          <div className="py-10 px-30">
+          <div className="py-10 px-30 xl:px-60 max-w-6xl">
           <span className="text-xs md:text-sm font-bold uppercase tracking-[0.25em] text- mb-4 text-[var(--accent2)] tracking-wildest">
             What We Offer
           </span>

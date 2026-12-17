@@ -31,8 +31,8 @@ const listings = [
     image: "/Images/Services/real-estate438.png",
   },
   {
-    title: "IT Park Commercial Space",
-    location: "Cebu IT Park",
+    title: "Lapu-Lapu Commercial Space",
+    location: "Lapu-Lapu City",
     type: "Commercial",
     price: "₱85,000 / mo",
     area: "120 sqm",
