@@ -18,9 +18,9 @@ export default function Services() {
 
         </section>
 
-        <section className="grid lg:grid-cols-2 min-h-[850px] lg:min-h-[500px] max-w-6xl mx-auto">
-          <div className="flex flex-col mx-auto my-auto w-[80%]"> {/* 1st section left side */}
-            <h2 className="text-8xl font-sans font-bold">01</h2>
+        <section className="grid lg:grid-cols-2 min-h-[850px] lg:min-h-[500px] max-w-6xl mx-auto">                          {/* 1st section */}
+          <div className="flex flex-col mx-auto my-auto sm:w-[85%] md:w-[80%] lg:w-full"> {/* 1st section left side */}
+            <h2 className="text-8xl font-sans font-bold text-gray-400">01</h2>
             <h4 className="text-[var(--accent2)] md:text-base lg:text-lg font-bold tracking-wider">Architectural & Project Design</h4>
             <h3 className="text-4xl font-bold">Design</h3>
             <p className="text-white/60 text-sm md:text-base lg:text-lg">Our design team transforms your vision into precise, buildable plans. We provide full architectural design, interior planning, 3D visualization, permit-ready documentation, and site planning.</p>
@@ -48,15 +48,15 @@ export default function Services() {
           <div className="flex flex-col mx-auto my-auto">
             <Image src="/Images/Services/design143.jpg" 
               alt="Design" 
-              width={550} 
-              height={400} 
-              className="object-cover"
+              width={600} 
+              height={500} 
+              className="object-cover w-full lg:w-[600px]"
             />
           </div>
         </section>
 
-        <section className="bg-[var(--dirty-gray)] "> {/* 2nd section */}
-        <div className=" min-h-[850px] lg:min-h-[500px] lg:max-w-6xl mx-auto px-6 grid lg:grid-cols-2 items-center">
+        <section className="bg-[var(--dirty-gray)] ">                     {/* 2nd section */}
+        <div className=" min-h-[850px] lg:min-h-[500px] lg:max-w-6xl mx-auto grid lg:grid-cols-2 items-center">
           <div className="order-last lg:order-first flex flex-col mx-auto lg:my-auto">
           <Image src="/Images/Services/construction317.png" 
               alt="Construction" 
@@ -65,8 +65,8 @@ export default function Services() {
               className="object-cover"
             />
           </div>
-          <div className="flex flex-col w-[80%] mx-auto">
-            <h2 className="text-8xl font-sans font-bold">02</h2>
+          <div className="flex flex-col sm:w-[85%] md:w-[80%] lg:w-[90%] mx-auto">
+            <h2 className="text-8xl font-sans font-bold text-gray-400">02</h2>
             <h4 className="text-[var(--accent2)] md:text-base lg:text-lg font-bold tracking-wider">
               Build with Confidence
             </h4>
@@ -96,8 +96,8 @@ export default function Services() {
 
         <section className="grid lg:grid-cols-2 max-w-6xl mx-auto  min-h-[850px] lg:min-h-[500px]"> {/* 3rd section */}
 
-          <div className="flex flex-col mx-auto my-auto w-[80%]">
-            <h2 className="text-8xl font-sans font-bold">03</h2>
+          <div className="flex flex-col mx-auto my-auto sm:w-[85%] md:w-[80%] lg:w-[90%]">
+            <h2 className="text-8xl font-sans font-bold text-gray-400">03</h2>
             <h4 className="text-[var(--accent2)] md:text-base lg:text-lg font-bold tracking-wider">Buy, Sell, Invest</h4>
             <h3 className="text-4xl font-bold">Real Estate</h3>
             <p className="text-white/60 text-sm md:text-base lg:text-lg">Browse our curated portfolio of residential lots, house and lot packages, commercial properties, and rental units across Metro Cebu. Our licensed brokers guide every transaction from inquiry to title.</p>
@@ -142,8 +142,8 @@ export default function Services() {
                 />
             </div>
               
-              <div className="flex flex-col my-auto mx-auto w-[80%]"> {/* 4th section right side */}
-                <h2 className="text-8xl font-sans font-bold">04</h2>
+              <div className="flex flex-col my-auto mx-auto sm:w-[85%] md:w-[80%] lg:w-[90%]"> {/* 4th section right side */}
+                <h2 className="text-8xl font-sans font-bold text-gray-400">04</h2>
                 <h4 className="text-[var(--accent2)] md:text-base lg:text-lg font-bold tracking-wider">Protect Your Investment</h4>
                 <h3 className="text-4xl font-bold">Property Management</h3>
                 <p className="text-white/60 text-sm md:text-base lg:text-lg">Our property management division offers comprehensive services for property owners. We handle tenants, maintenance, finances, and compliance — so you can enjoy passive income without the operational burden.</p>

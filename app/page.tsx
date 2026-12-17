@@ -8,7 +8,7 @@ export default async function Home() {
   const projects = await getProjects();
   return (
     <main>
-      <section className="relative min-h-[600px] md:max-h-screen[300px] lg:min-h-screen grid grid-cols-1 md:grid-cols-2">
+      <section className="relative grid min-h-[560px] grid-cols-1 md:min-h-[72vh] md:max-h-[760px] md:grid-cols-2">
         
           <div className="relative z-10 flex flex-col items-center text-center min-h-full md:items-start md:text-left md:px-[10%] py-[15%]">          
             <div className="intro-reveal flex items-center gap-4 mb-8">
@@ -36,8 +36,8 @@ export default async function Home() {
         
         <div className="intro-hero-media absolute inset-0 md:relative min-h-[400px] overflow-hidden">
             <Image
-              src="/Images/Main/hero.jpg"
-              alt="Double L Builders project"
+              src="/Images/Main/home-hero.jpg"
+              alt="A modern house at dusk with warm light in the windows"
               fill
               sizes="(max-width: 768px) 80vw, 40vw"
               className="object-cover"

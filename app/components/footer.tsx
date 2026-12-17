@@ -1,5 +1,30 @@
 import Link from "next/link";
 
+const socials = [
+  {
+    label: "Facebook",
+    href: "https://facebook.com/doublelbuilders",
+    hover: "hover:border-[#1877F2] hover:bg-[#1877F2] hover:text-white",
+    icon: (
+      <svg viewBox="0 0 24 24" aria-hidden="true" className="h-4 w-4 fill-current">
+        <path d="M14.5 8.5V6.8c0-.7.5-1 1.2-1H17V3h-2.1C12.4 3 11 4.4 11 6.6v1.9H9v2.8h2V21h3.5v-9.7h2.3l.4-2.8h-2.7Z" />
+      </svg>
+    ),
+  },
+  {
+    label: "Instagram",
+    href: "https://instagram.com/doublelbuilders",
+    hover: "hover:border-[#E1306C] hover:bg-[#E1306C] hover:text-white",
+    icon: (
+      <svg viewBox="0 0 24 24" aria-hidden="true" className="h-4 w-4 fill-none stroke-current">
+        <rect x="4" y="4" width="16" height="16" rx="4" strokeWidth="1.8" />
+        <circle cx="12" cy="12" r="3.5" strokeWidth="1.8" />
+        <circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none" />
+      </svg>
+    ),
+  },
+];
+
 export default function Footer() {
   return (
     <footer className="relative overflow-hidden border-t border-white/10 bg-black text-white">
@@ -19,6 +44,21 @@ export default function Footer() {
             Building quality homes, commercial spaces, and lasting value across Cebu with integrity,
             craftsmanship, and trusted expertise.
           </p>
+
+          <div className="mt-5 flex gap-3">
+            {socials.map((social) => (
+              <a
+                key={social.label}
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={social.label}
+                className={`flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-stone-300 transition ${social.hover}`}
+              >
+                {social.icon}
+              </a>
+            ))}
+          </div>
         </div>
 
         <div>
