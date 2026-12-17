@@ -5,17 +5,14 @@ import Link from 'next/link'
 export default function Services() {
     return (
       <main>
-        <section className="relative min-h-[200px] md:max-h-screen[300px] xl:min-h-[250px] bg-[var(--dirty-gray)]">
-
-          <div className="py-10 px-30 xl:px-60 max-w-6xl">
-          <span className="text-xs md:text-sm font-bold uppercase tracking-[0.25em] text- mb-4 text-[var(--accent2)] tracking-wildest">
-            What We Offer
-          </span>
-          
-          <h1 className="text-5xl md:text-6xl lg:text-6xl font-black tracking-tight leading-[1.05] lg:py-3">Our Services</h1>
-          <p className="text-white/60 text-sm md:text-base lg:text-lg">Four areas of expertise. One trusted company.</p>
+        <section className="bg-[var(--dirty-gray)]">
+          <div className="mx-auto w-full max-w-6xl px-6 py-12 sm:w-[85%] sm:px-0 md:w-[80%] lg:w-full lg:py-16">
+            <span className="mb-4 block text-xs font-bold uppercase tracking-[0.25em] text-[var(--accent2)] md:text-sm">
+              What We Offer
+            </span>
+            <h1 className="text-5xl font-black leading-[1.05] tracking-tight md:text-6xl">Our Services</h1>
+            <p className="mt-3 text-sm text-white/60 md:text-lg">Four areas of expertise. One trusted company.</p>
           </div>
-
         </section>
 
         <section className="grid lg:grid-cols-2 min-h-[850px] lg:min-h-[500px] max-w-6xl mx-auto">                          {/* 1st section */}

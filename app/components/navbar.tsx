@@ -28,9 +28,9 @@ const navbar = () => {
           </Link>
         </nav>
 
-        <button className="hidden rounded-full border border-[#b83f3f] bg-[#a82020] px-4 py-2 text-[11px] font-bold uppercase tracking-[0.18em] text-white shadow-[0_10px_26px_rgba(168,32,32,0.35)] transition hover:bg-[#8f1d1d] md:block">
+        <Link href="/contact" className="hidden rounded-full border border-[#b83f3f] bg-[#a82020] px-4 py-2 text-[11px] font-bold uppercase tracking-[0.18em] text-white shadow-[0_10px_26px_rgba(168,32,32,0.35)] transition hover:bg-[#8f1d1d] md:block">
           Get a Quote
-        </button>
+        </Link>
 
         <button className="text-2xl text-white md:hidden">☰</button>
       </div>

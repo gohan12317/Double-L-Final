@@ -24,8 +24,8 @@ export default async function Home() {
         <p className="intro-reveal text-gray-300 w-3/4">Full-service construction and real estate company across Cebu since 2010. Design, build, buy, sell, and manage — all under one trusted name.</p>
 
         <div className="intro-reveal flex gap-4 mt-8">
-          <Link href="/projects" className="bg-[var(--accent)] text-white font-bold py-2 px-4 rounded hover:bg-[#8f1d1d]">
-            View Our Projects
+          <Link href="/Properties" className="bg-[var(--accent)] text-white font-bold py-2 px-4 rounded hover:bg-[#8f1d1d]">
+            View Properties
           </Link>
           <Link href="/contact" className="border border-white text-white font-bold py-2 px-4 rounded hover:bg-white hover:text-black">
             Contact Us
@@ -140,31 +140,20 @@ export default async function Home() {
       </section>
 
 
-      <section className="bg-[#111111] p-8 md:p-12 "> {/* Services */}
-      <div className="py-8">
-          <h1 className="text-4xl font-bold text-white">Our Services</h1>
-          <p className="text-white/70 text-sm leading-relaxed mb-6 max-w-sm">We offer a comprehensive range of services to meet all your real estate needs, from property sales and acquisitions to management and investment advisory. </p>
-      </div>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-          <div className="bg-[#222222] p-4 md:p-6">
-            <h3 className="text-xl font-bold text-white mb-4">Design</h3>
-            <p className="text-white/70 text-sm leading-relaxed">Architectural design, 3D visualization, and construction documentation from concept to permit-ready drawings.</p>
-          </div>
-          <div className="bg-[#222222] p-4 md:p-6">
-            <h3 className="text-xl font-bold text-white mb-4">Construction</h3>
-            <p className="text-white/70 text-sm leading-relaxed">Residential, commercial, and design-build construction with rigorous quality control from groundbreaking to handover.</p>
-          </div>
-            <div className="bg-[#222222] p-4 md:p-6">
-              <h3 className="text-xl font-bold text-white mb-4">Real Estate</h3>
-              <p className="text-white/70 text-sm leading-relaxed">Licensced brokerage for lots, house & lots, commercial properties and rentals across Metro Cebu.</p>
-          </div>
-            <div className="bg-[#222222] p-4 md:p-6">
-              <h3 className="text-xl font-bold text-white mb-4">Property Management</h3>
-              <p className="text-white/70 text-sm leading-relaxed">End-to-end property management for owners — tenant placement, rent collection, maintenance, and reporting.</p>
-          </div>          
+      <section className="bg-[#111111] px-8 py-12 md:px-12">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <h2 className="text-4xl font-bold text-white">Our Services</h2>
+          <Link href="/services" className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/80 hover:text-white">
+            See all services
+          </Link>
         </div>
-
-
+        <div className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
+          {["Design", "Construction", "Real Estate", "Property Management"].map((name) => (
+            <Link key={name} href="/services" className="bg-[#222222] px-4 py-6 text-lg font-bold text-white transition hover:bg-[#2c2c2c] md:px-6">
+              {name}
+            </Link>
+          ))}
+        </div>
       </section>
 
 
