@@ -1,4 +1,6 @@
 import React from 'react'
+import Image from 'next/image'
+import Link from 'next/link'
 
 export default function Services() {
     return (
@@ -16,26 +18,155 @@ export default function Services() {
 
         </section>
 
-        <section className="grid grid-cols-2 min-h-[500px]">
-          <div className="flex flex-col mx-auto my-auto w-[70%]">
+        <section className="grid lg:grid-cols-2 min-h-[850px] lg:min-h-[500px] max-w-6xl mx-auto">
+          <div className="flex flex-col mx-auto my-auto w-[80%]"> {/* 1st section left side */}
             <h2 className="text-8xl font-sans font-bold">01</h2>
             <h4 className="text-[var(--accent2)] md:text-base lg:text-lg font-bold tracking-wider">Architectural & Project Design</h4>
             <h3 className="text-4xl font-bold">Design</h3>
             <p className="text-white/60 text-sm md:text-base lg:text-lg">Our design team transforms your vision into precise, buildable plans. We provide full architectural design, interior planning, 3D visualization, permit-ready documentation, and site planning.</p>
+
+            <div className="grid grid-cols-2 my-5 gap-4">
+              <div>
+                <p><span className="text-[var(--accent2)] mr-2">✓</span> Residential Lots</p>
+                <p><span className="text-[var(--accent2)] mr-2">✓</span> House & Lot Packages</p>
+                <p><span className="text-[var(--accent2)] mr-2">✓</span> Commercial Properties</p>
+              </div>
+              <div>
+                <p><span className="text-[var(--accent2)] mr-2">✓</span> Rental Properties</p>
+                <p><span className="text-[var(--accent2)] mr-2">✓</span> Investment Consultation</p>
+                <p><span className="text-[var(--accent2)] mr-2">✓</span> Property Valuation</p>
+              </div>
+            </div>
+            <Link
+                href="/contact"
+                className="inline-flex items-center justify-center gap-3 bg-white text-black px-3 py-2 mt-4 text-sm font-semibold tracking-wide transition-all duration-300 hover:bg-[var(--accent2)] hover:text-white w-fit"
+              >
+                Inquire About Design
+                <span className="text-lg">↗</span>
+              </Link>
           </div>
-          <div>
-            
+          <div className="flex flex-col mx-auto my-auto">
+            <Image src="/Images/Services/design143.jpg" 
+              alt="Design" 
+              width={550} 
+              height={400} 
+              className="object-cover"
+            />
           </div>
         </section>
 
-        <section className="min-h-[500px] md:grid md:grid-cols-2">
-          
-            <p>1st section</p>
-          
-          <div className="flex flex-col mx-auto my-auto">
+        <section className="bg-[var(--dirty-gray)] "> {/* 2nd section */}
+        <div className=" min-h-[850px] lg:min-h-[500px] lg:max-w-6xl mx-auto px-6 grid lg:grid-cols-2 items-center">
+          <div className="order-last lg:order-first flex flex-col mx-auto lg:my-auto">
+          <Image src="/Images/Services/construction317.png" 
+              alt="Construction" 
+              width={550} 
+              height={400} 
+              className="object-cover"
+            />
+          </div>
+          <div className="flex flex-col w-[80%] mx-auto">
             <h2 className="text-8xl font-sans font-bold">02</h2>
+            <h4 className="text-[var(--accent2)] md:text-base lg:text-lg font-bold tracking-wider">
+              Build with Confidence
+            </h4>
             <h3 className="text-4xl font-bold">Construction</h3>
-            <p className="text-white/60 text-sm md:text-base lg:text-lg">We build your dream home with precision and quality.</p>
+            <p className="text-white/60 text-sm md:text-base lg:text-lg">
+              From foundation to finishing, our construction team delivers quality builds on time and within budget.
+            </p>
+            <div className="grid grid-cols-2 mt-8">
+              <p><span className="text-[var(--accent2)] mr-2">✓</span> Residential Construction</p>
+              <p><span className="text-[var(--accent2)] mr-2">✓</span> Commercial Construction</p>
+              <p><span className="text-[var(--accent2)] mr-2">✓</span> Design & Build Projects</p>
+              <p><span className="text-[var(--accent2)] mr-2">✓</span> Renovation & Fit-Out</p>
+              <p><span className="text-[var(--accent2)] mr-2">✓</span> Construction Management</p>
+              <p><span className="text-[var(--accent2)] mr-2">✓</span> Quality Assurance</p>
+            </div>
+            <Link
+                href="/contact"
+                className="inline-flex items-center justify-center gap-4 bg-white text-black px-3 py-2 mt-4 text-sm font-semibold tracking-wide transition-all duration-300 hover:bg-[var(--accent2)] hover:text-white w-fit"
+              >
+                Inquire About Construction
+                <span className="text-lg">↗</span>
+              </Link>
+          </div>
+
+      </div> 
+        </section>
+
+        <section className="grid lg:grid-cols-2 max-w-6xl mx-auto  min-h-[850px] lg:min-h-[500px]"> {/* 3rd section */}
+
+          <div className="flex flex-col mx-auto my-auto w-[80%]">
+            <h2 className="text-8xl font-sans font-bold">03</h2>
+            <h4 className="text-[var(--accent2)] md:text-base lg:text-lg font-bold tracking-wider">Buy, Sell, Invest</h4>
+            <h3 className="text-4xl font-bold">Real Estate</h3>
+            <p className="text-white/60 text-sm md:text-base lg:text-lg">Browse our curated portfolio of residential lots, house and lot packages, commercial properties, and rental units across Metro Cebu. Our licensed brokers guide every transaction from inquiry to title.</p>
+            <div className="grid grid-cols-2 my-5 gap-4">
+            <div>
+              <p><span className="text-[var(--accent2)] mr-2">✓</span> Residential Lots</p>
+              <p><span className="text-[var(--accent2)] mr-2">✓</span> House & Lot Packages</p>
+              <p><span className="text-[var(--accent2)] mr-2">✓</span> Commercial Properties</p>
+            </div>
+            <div>
+            <p><span className="text-[var(--accent2)] mr-2">✓</span> Rental Properties</p>
+              <p><span className="text-[var(--accent2)] mr-2">✓</span> Investment Consultation</p>
+              <p><span className="text-[var(--accent2)] mr-2">✓</span> Property Valuation</p>
+            </div>
+          </div>
+          <Link
+                href="/contact"
+                className="inline-flex items-center justify-center gap-4 bg-white text-black px-3 py-2 mt-4 text-sm font-semibold tracking-wide transition-all duration-300 hover:bg-[var(--accent2)] hover:text-white w-fit"
+              >
+                Inquire About Real Estate
+                <span className="text-lg">↗</span>
+              </Link>
+          </div>
+          <div className="flex flex-col mx-auto my-auto">
+            <Image src="/Images/Services/real-estate438.png" 
+                alt="Real Estate" 
+                width={550} 
+                height={400} 
+                className="object-cover"
+              />
+          </div>
+        </section>
+
+        <section className="bg-[var(--dirty-gray)]"> {/* 4th section */}
+          <div className="grid lg:grid-cols-2 max-w-6xl mx-auto min-h-[850px] lg:min-h-[500px]">
+            <div className="order-last lg:order-first flex flex-col mx-auto my-auto">
+              <Image src="/Images/Services/real-estate314.png" 
+                  alt="Property Management" 
+                  width={550} 
+                  height={400} 
+                  className="object-cover"
+                />
+            </div>
+              
+              <div className="flex flex-col my-auto mx-auto w-[80%]"> {/* 4th section right side */}
+                <h2 className="text-8xl font-sans font-bold">04</h2>
+                <h4 className="text-[var(--accent2)] md:text-base lg:text-lg font-bold tracking-wider">Protect Your Investment</h4>
+                <h3 className="text-4xl font-bold">Property Management</h3>
+                <p className="text-white/60 text-sm md:text-base lg:text-lg">Our property management division offers comprehensive services for property owners. We handle tenants, maintenance, finances, and compliance — so you can enjoy passive income without the operational burden.</p>
+                <div className="grid grid-cols-2 my-5 gap-4">
+                <div>
+                  <p><span className="text-[var(--accent2)] mr-2">✓</span> Tenant Screening & Placement</p>
+                  <p><span className="text-[var(--accent2)] mr-2">✓</span> Property Maintenance</p>
+                  <p><span className="text-[var(--accent2)] mr-2">✓</span> Financial Reporting</p>
+                </div>
+                <div>
+                  <p><span className="text-[var(--accent2)] mr-2">✓</span> Rent Collection & Disbursement</p>
+                  <p><span className="text-[var(--accent2)] mr-2">✓</span> Regular Inspections</p>
+                  <p><span className="text-[var(--accent2)] mr-2">✓</span> Legal Compliance</p>
+                </div>
+              </div>
+              <Link
+                href="/contact"
+                className="inline-flex items-center justify-center gap-4 bg-white text-black px-3 py-2 mt-4 text-sm font-semibold tracking-wide transition-all duration-300 hover:bg-[var(--accent2)] hover:text-white w-fit"
+              >
+                Inquire About Real Estate
+                <span className="text-lg">↗</span>
+              </Link>
+              </div>
           </div>
         </section>
       </main>
