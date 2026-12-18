@@ -110,8 +110,13 @@ export default async function Home() {
       <section className="grid grid-cols-1 md:grid-cols-2 md: "> {/* Propaganda */}
         <Link href="/services">
           <div className="relative min-h-[300px] md:min-h-[480px] flex items-end group cursor-pointer">
-            <img src="/Images/Main/next.avif" alt="Double L Builders project" 
-            className="absolute inset-0 w-full h-full object-cover" />
+            <Image
+              src="/Images/Main/next.avif"
+              alt="Construction work by Double L Builders"
+              fill
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="object-cover"
+            />
             <div className="absolute inset-0 bg-black/65 group-hover:bg-black/55 transition-colors" />
               <div className='relative p-10 lg:p-14 w=full'>
             <div className="w-10 h-0.5 bg-accent mb-5" />
@@ -124,8 +129,13 @@ export default async function Home() {
         </Link>
         <Link href="/properties">
           <div className="relative min-h-[300px] md:min-h-[480px] flex items-end group cursor-pointer">
-            <img src="/Images/Main/photo-1600596542815-ffad4c1539a9.avif" alt="Double L Builders project" 
-            className="absolute inset-0 w-full h-full object-cover" />
+            <Image
+              src="/Images/Main/photo-1600596542815-ffad4c1539a9.avif"
+              alt="A modern house listed by Double L Builders"
+              fill
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="object-cover"
+            />
             <div className="absolute inset-0 bg-black/65 group-hover:bg-black/55 transition-colors" />
           <div className="relative p-10 lg:p-14 w-full">
             <div className="w-10 h-0.5 bg-accent mb-5" />
